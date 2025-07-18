@@ -1,45 +1,70 @@
-# 📊 Excel Sales Dashboard
+# 📊 Excel Sales & Production Dashboards
 
-This repository features a professional Excel-based **Sales Dashboard** created for business intelligence and decision-making.
+This repository features two professional Excel-based dashboards created for business intelligence, production tracking, and decision-making.
 
 ---
 
-## 🔧 Features
+## 📁 Projects Included
 
+### 1. **EcoCo Industrial Production Dashboard**
+
+**EcoCo** is Pakistan's first eco-friendly industrial management organization.  
+This dashboard tracks production data across various product types and managers with a clean, interactive UI.
+
+#### 🔧 Features
+- **Interactive Sidebar Navigation**  
+  Clicking sidebar icons takes you to relevant sheets (Production, Managers, Cost Analysis, etc.)
+- **KPIs at a Glance**
+  - Total Units Produced  
+  - Average Cost Per Unit  
+  - Total Production Orders  
+- **Production by Manager**  
+  Horizontal bar chart showing order distribution across managers
+- **Cost Breakdown by Product Type**  
+  Both pie and column charts for detailed cost visualization (Automobiles, Machinery, Furniture, Electronics)
+- **Units Produced Over Time**  
+  Line chart visualizing monthly trends in unit production
+
+---
+
+### 2. **Sales Dashboard**
+
+A clean and modern Excel dashboard built to visualize sales data across multiple dimensions.
+
+#### 🔧 Features
 - **Profit by Payment Method**  
-  Visual breakdown of profits via Cash, Credit Card, PayPal, and Bank Transfer.
-
+  Visual breakdown via Cash, Credit Card, PayPal, and Bank Transfer
 - **Revenue by Categories**  
-  Horizontal bar chart for easy comparison across Software, Healthcare, Furniture, Electronics, and Clothing.
-
+  Horizontal bar chart: Software, Healthcare, Furniture, Electronics, and Clothing
 - **Expense Distribution by Department**  
-  Pie chart showing percentage share of department-wise expenses (IT, Marketing, HR, etc.).
-
-- **Transactions Processed by Region**  
-  Area chart tracking transaction volume in Africa, Asia-Pacific, Europe, North America, and South America.
-
-- **Comparative Line Chart: Revenue, Profit, Expense**  
-  Tracks trends by department over time for deeper performance insights.
-
+  Pie chart for IT, Marketing, HR, etc.
+- **Transactions by Region**  
+  Area chart covering global regions
+- **Comparative Line Chart**  
+  Revenue, Profit, and Expense over time for performance insights
 
 ---
 
 ## 💡 Tools Used
 
 - **Microsoft Excel**
-- Charts: Column, Bar, Pie, Area, Line
-- Cell formatting and layout styling for dashboard feel
+- Charts: Column, Bar, Pie, Line, Area
+- Slicers & Dynamic Ranges
+- Cell formatting for professional styling
+- Hyperlinked icons for navigation
 
 ---
 
-## 📌 Use Case
+## 📌 Use Cases
 
-Designed for business analysts, managers, or anyone needing a quick yet comprehensive view of sales performance data. Can be adapted for multiple industries or departments.
-
+Ideal for:
+- Business Analysts & Financial Managers  
+- Industrial Operations Teams  
+- Students or professionals building dashboards for portfolios
 
 ---
 
 ## 📬 Feedback or Contributions
 
-Feel free to open issues or submit pull requests if you'd like to contribute improvements!
-
+Got suggestions or improvements?  
+Feel free to open an issue or submit a pull request!
